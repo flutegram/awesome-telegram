@@ -136,3 +136,4 @@ If you appreciate the content 📖, support projects visibility, give 👍| ⭐|
 
 ## Misc
 - [libtgvoip](https://github.com/grishka/libtgvoip) - VoIP library for Telegram clients.
+- [TeleGet](https://github.com/xwc9527/TeleGet) - High-speed Telegram file downloader SDK with multi-connection parallel downloading.
