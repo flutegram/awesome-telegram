@@ -136,3 +136,4 @@ If you appreciate the content 📖, support projects visibility, give 👍| ⭐|
 
 ## Misc
 - [libtgvoip](https://github.com/grishka/libtgvoip) - VoIP library for Telegram clients.
+- [Cyber Collector](https://t.me/cybercollectorbot) - Free Telegram bot for downloading TikTok (no watermark), Instagram Reels/Stories, YouTube+Shorts, X/Twitter, Facebook videos. No signup, no ads. [Website](https://cybercollector.hitkey.io)
